@@ -1,3 +1,18 @@
-# orderflow-backend
-OrderFlow is a production-style order and inventory backend built with FastAPI, PostgreSQL, Docker, and AWS S3
-x
+# OrderFlow Backend
+
+OrderFlow is a production-style order and inventory backend built with FastAPI, PostgreSQL, Docker, and AWS S3.
+
+## Setup
+
+Create and activate a Python virtual environment:
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
