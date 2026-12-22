@@ -8,7 +8,7 @@ Create and activate a Python virtual environment:
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1
 ```
 
 Install the dependencies:
